@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+    <!-- Top HUD -->
+    <div id="hudTop">
+      <div class="hudLeft">
+        <div class="pill" id="lvlPill">Lv.1</div>
+        <div class="pill" id="goldPill">Gold: 0</div>
+      </div>
+
+      <div class="hudCenter">
+        <div class="barWrap" id="hpBar">
+          <div class="barFill"></div>
+          <div class="barTxt" id="hpTxt">HP 0/0</div>
+        </div>
+        <div class="barWrap" id="xpBar">
+          <div class="barFill"></div>
+          <div class="barTxt" id="xpTxt">XP 0/0</div>
+        </div>
+      </div>
+
+      <div class="hudRight">
+        <span id="langLabel">Язык:</span>
+        <select id="langSel">
+          <option value="ru">Русский</option>
+          <option value="ky">Кыргызча</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Canvas -->
+    <canvas id="game" width="960" height="540"></canvas>
+
+    <!-- Hint -->
+    <div id="hint"></div>
+
+    <!-- Mobile Controls -->
+    <div id="mobileUI">
+      <div id="joyBase">
+        <div id="joyKnob"></div>
+      </div>
+
+      <div id="mobileBtns">
+        <button id="mAction">Действие</button>
+        <button id="mSprint">Спринт</button>
+        <button id="mSave">Сохранить</button>
+        <button id="mInv">Инв</button>
+        <button id="mEquip">Экип</button>
+        <button id="mSkills">Навыки</button>
+      </div>
+    </div>
+
+    <!-- Panels Backdrop -->
+    <div id="panelBackdrop" class="hidden"></div>
+
+    <!-- Inventory Panel -->
+    <div id="invPanel" class="panel hidden">
+      <div class="panelHead">
+        <div class="panelTitle" id="invTitle">Инвентарь</div>
+        <button class="panelCloseBtn">Закрыть</button>
+      </div>
+      <div id="invGrid" class="grid"></div>
+    </div>
+
+    <!-- Equipment Panel -->
+    <div id="equipPanel" class="panel hidden">
+      <div class="panelHead">
+        <div class="panelTitle" id="equipTitle">Экипировка</div>
+        <button class="panelCloseBtn">Закрыть</button>
+      </div>
+      <div id="equipBox" class="box"></div>
+    </div>
+
+    <!-- Skills Panel -->
+    <div id="skillsPanel" class="panel hidden">
+      <div class="panelHead">
+        <div class="panelTitle" id="skillsTitle">Навыки</div>
+        <button class="panelCloseBtn">Закрыть</button>
+      </div>
+      <div id="skillsBox" class="box"></div>
+    </div>
+
+    <!-- Shop Panel -->
+    <div id="shopPanel" class="panel hidden">
+      <div class="panelHead">
+        <div class="panelTitle" id="shopTitle">Магазин</div>
+        <div class="shopHeadBtns">
+          <button id="shopExit" class="exitBtn">Выйти</button>
+          <button class="panelCloseBtn">Закрыть</button>
+        </div>
+      </div>
+      <div id="shopList" class="box"></div>
+    </div>
+
+    <!-- Dialog -->
+    <div id="dialog" class="dialog hidden">
+      <div class="dialogCard">
+        <div class="dialogTitle" id="dialogTitle"></div>
+        <div class="dialogText" id="dialogText"></div>
+        <div class="dialogBtns" id="dialogBtns"></div>
+      </div>
+    </div>
+  </div>
+    <script src="game.js"></script>
+</body>
+</html>
